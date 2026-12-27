@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090514" />
+  <title>Happy Birthday Nicole 🌻</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="nebula nebula-one"></div><div class="nebula nebula-two"></div>
+
+  <header class="topbar"><span>✦ A LITTLE UNIVERSE FOR YOU ✦</span><span class="top-heart">♥</span></header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="eyebrow">A DAY AS SPECIAL AS YOU ARE</div>
+      <h1>Happy Birthday<br><em>Nicole</em></h1>
+      <p class="hero-sub">Today, the universe celebrates you. 🌻</p>
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="heart-core">♥</div><span class="orbit-word word-one">KEEP SHINING</span><span class="orbit-word word-two">YOU ARE LOVED</span>
+      </div>
+      <button class="primary-btn" data-scroll="wishes">Open your surprise <span>✧</span></button>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="section wishes" id="wishes">
+      <div class="section-kicker">01 / YOUR DAY</div>
+      <h2>To the girl who makes<br><em>life brighter</em></h2>
+      <p class="section-copy">May this new chapter bring you beautiful moments, answered prayers, endless laughter and every good thing your heart has been hoping for.</p>
+      <div class="wish-chips"><span>More life ✨</span><span>More joy 🌷</span><span>More blessings 💗</span></div>
+      <button class="text-btn" data-scroll="letter">There's something I wrote for you <span>→</span></button>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-kicker">02 / FROM MY HEART</div>
+      <h2>A letter for <em>Nicole</em></h2>
+      <p class="section-copy">Some words are too special to rush. Open this when you're ready. 💌</p>
+      <button class="envelope-wrap" id="openLetter" aria-label="Open your letter">
+        <span class="envelope-glow"></span><span class="envelope"> <span class="env-flap"></span><span class="env-heart">♥</span><span class="env-label">For Nicole, with love</span></span>
+        <span class="open-label">TAP TO OPEN MY LETTER</span>
+      </button>
+      <article class="letter-card" id="letterCard" aria-hidden="true">
+        <div class="letter-top">🌻 &nbsp; A NOTE FROM MY HEART &nbsp; 🌻</div>
+        <div class="letter-text">
+          <p>Happy birthday sweetheart 🌻💕🫂</p>
+          <p>I hope you are having a wonderful day as you celebrate a new age. The thing is, I wish I was there to make your day more than it already is because you came into my life and made it a home for both of us. You changed me into a better version of myself and I’m grateful.</p>
+          <p>I pray that this new age gives you back what you lost and more. I pray it gives you what you wish for and more life so we keep on celebrating your birthday. You deserve the spotlight today you deserve the shine as a star you are.</p>
+          <p>I love you so much and I’m not going to stop even if my body gives up, my soul will remember you in the next life. You mean everything to me and I will love you with everything I have you are special to me and you should never forget that.</p>
+          <p>I love you endlessly Nicole Chithope-Mwale because you’re my today and all my tomorrow’s.</p>
+          <p>Once again happy birthday My love❤️💗😊</p>
+        </div>
+        <div class="letter-sign">Forever yours <span>♥</span></div>
+      </article>
+      <button class="text-btn next-after-letter" data-scroll="gift">I have one more surprise for you <span>→</span></button>
+    </section>
+
+    <section class="section gift-section" id="gift">
+      <div class="section-kicker">03 / JUST FOR YOU</div>
+      <h2>One last surprise<br><em>for you, Nicole...</em></h2>
+      <p class="section-copy">A little something chosen with you in mind. Tap the box to unwrap it. 🎁</p>
+      <button class="gift-stage" id="openGift" aria-label="Open your birthday gift">
+        <span class="gift-spark spark-a">✦</span><span class="gift-spark spark-b">✧</span><span class="gift-spark spark-c">✦</span>
+        <span class="gift-box"><span class="gift-lid"><i></i></span><span class="gift-body"><i></i></span><span class="gift-bow"></span></span>
+        <span class="gift-tap">TAP TO UNWRAP</span>
+      </button>
+      <div class="gift-reveal" id="giftReveal" aria-hidden="true">
+        <div class="reveal-heading">Because someone as special as you<br><em>deserves something special. ❤️</em></div>
+        <div class="gift-gallery">
+          <figure><img src="assets/gift-hamper.jpeg" alt="Nicole's pink birthday hamper with clothes and chocolates"><figcaption>A little hamper of happiness</figcaption></figure>
+          <figure><img src="assets/nike-shoes.jpeg" alt="The black Nike shoes gifted to Nicole"><figcaption>A fresh pair, just for you</figcaption></figure>
+          <figure><img src="assets/nike-box.jpeg" alt="Nike shoebox gift presentation"><figcaption>Wrapped with love</figcaption></figure>
+        </div>
+        <p class="final-line">Happy birthday, my love. I hope you feel celebrated today and always. 🌻💕</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>MADE WITH LOVE, FOR NICOLE <span>♥</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
